@@ -142,6 +142,12 @@ The following table presents the validation and test performance of the three ev
 <img src="results/feature_importance.png" width="85%" alt="Feature importance">
 </div>
 
+### Streamlit Dashboard
+
+<div align="center">
+<img src="results/dashboard_screenshot.png" width="90%" alt="NIDS Streamlit Dashboard">
+</div>
+
 ## 🖥️ Interactive Streamlit Dashboard
 
 The project includes an interactive dashboard with four main sections:
