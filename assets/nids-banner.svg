@@ -1,0 +1,38 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080D18"/>
+      <stop offset="100%" stop-color="#101D35"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00D4FF"/>
+      <stop offset="100%" stop-color="#5271FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <g stroke="#00D4FF" stroke-width="1.5" opacity=".35" fill="none">
+    <path d="M0 65 L180 125 L300 45 L440 110"/>
+    <path d="M1280 55 L1110 120 L980 45 L850 115"/>
+    <path d="M0 260 L180 200 L300 270 L430 210"/>
+    <path d="M1280 260 L1100 200 L970 270 L850 210"/>
+  </g>
+  <g fill="#00D4FF">
+    <circle cx="180" cy="125" r="5"/>
+    <circle cx="300" cy="45" r="5"/>
+    <circle cx="440" cy="110" r="5"/>
+    <circle cx="1110" cy="120" r="5"/>
+    <circle cx="980" cy="45" r="5"/>
+    <circle cx="850" cy="115" r="5"/>
+    <circle cx="180" cy="200" r="5"/>
+    <circle cx="300" cy="270" r="5"/>
+    <circle cx="1100" cy="200" r="5"/>
+    <circle cx="970" cy="270" r="5"/>
+  </g>
+  <g fill="none" stroke="url(#cyan)" stroke-width="4" opacity=".9">
+    <path d="M640 38 L700 60 V115 C700 160 670 184 640 198 C610 184 580 160 580 115 V60 Z"/>
+    <path d="M615 112 L635 132 L670 91"/>
+  </g>
+  <text x="640" y="235" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="38" font-weight="bold">AI-Based Network Intrusion Detection System</text>
+  <text x="640" y="275" text-anchor="middle" fill="#00D4FF" font-family="Arial,sans-serif" font-size="21" letter-spacing="4">DETECT • CLASSIFY • ALERT</text>
+</svg>
