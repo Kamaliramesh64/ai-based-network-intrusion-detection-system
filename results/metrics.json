@@ -1,0 +1,87 @@
+{
+  "best_model": "XGBoost",
+  "rf_params": {
+    "max_depth": 20,
+    "n_estimators": 100
+  },
+  "selected_features": [
+    "protocol_type_icmp",
+    "service_domain_u",
+    "service_eco_i",
+    "service_http",
+    "service_private",
+    "flag_S0",
+    "flag_SF",
+    "duration",
+    "src_bytes",
+    "dst_bytes",
+    "logged_in",
+    "count",
+    "srv_count",
+    "serror_rate",
+    "srv_serror_rate",
+    "rerror_rate",
+    "srv_rerror_rate",
+    "same_srv_rate",
+    "diff_srv_rate",
+    "srv_diff_host_rate",
+    "dst_host_count",
+    "dst_host_srv_count",
+    "dst_host_same_srv_rate",
+    "dst_host_diff_srv_rate",
+    "dst_host_same_src_port_rate",
+    "dst_host_srv_diff_host_rate",
+    "dst_host_serror_rate",
+    "dst_host_srv_serror_rate",
+    "dst_host_rerror_rate",
+    "dst_host_srv_rerror_rate"
+  ],
+  "train_rows": 125973,
+  "test_rows": 22544,
+  "test_metrics": {
+    "accuracy": 0.7730660042583393,
+    "precision_macro": 0.7794704476069884,
+    "recall_macro": 0.5391547353053391,
+    "f1_macro": 0.5562189614813549,
+    "f1_weighted": 0.7338225670237574,
+    "false_positive_rate": 0.02955411389146329,
+    "detection_rate": 0.646536273669446
+  },
+  "confusion_matrix": [
+    [
+      9424,
+      71,
+      210,
+      2,
+      4
+    ],
+    [
+      1204,
+      6142,
+      114,
+      0,
+      0
+    ],
+    [
+      588,
+      165,
+      1668,
+      0,
+      0
+    ],
+    [
+      2687,
+      0,
+      5,
+      184,
+      9
+    ],
+    [
+      57,
+      0,
+      0,
+      0,
+      10
+    ]
+  ]
+}

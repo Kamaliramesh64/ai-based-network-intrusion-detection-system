@@ -1,0 +1,13 @@
+Model: XGBoost
+
+              precision    recall  f1-score   support
+
+      Normal       0.68      0.97      0.80      9711
+         DoS       0.96      0.82      0.89      7460
+       Probe       0.84      0.69      0.76      2421
+         R2L       0.99      0.06      0.12      2885
+         U2R       0.43      0.15      0.22        67
+
+    accuracy                           0.77     22544
+   macro avg       0.78      0.54      0.56     22544
+weighted avg       0.83      0.77      0.73     22544

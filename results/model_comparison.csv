@@ -1,1 +1,4 @@
-
+model,val_accuracy,val_precision_macro,val_recall_macro,val_f1_macro,val_f1_weighted,val_false_positive_rate,val_detection_rate,test_accuracy,test_precision_macro,test_recall_macro,test_f1_macro,test_f1_weighted,test_false_positive_rate,test_detection_rate,latency_ms_per_record
+Random Forest,0.9985,0.956,0.8669,0.898,0.9984,0.0006,0.9974,0.7415,0.7613,0.4728,0.4729,0.6931,0.0264,0.5837,24.07
+XGBoost,0.999,0.9417,0.9552,0.9481,0.999,0.0008,0.9989,0.7731,0.7795,0.5392,0.5562,0.7338,0.0296,0.6465,4.05
+SVM (linear),0.9508,0.6344,0.7543,0.6637,0.9544,0.0496,0.9634,0.7149,0.6199,0.505,0.4935,0.6848,0.0822,0.6054,3.52
