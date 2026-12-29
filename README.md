@@ -107,8 +107,27 @@ The dataset supports the classification of network traffic into five categories:
 The system evaluates model performance using classification metrics and visualizations.
 
 ### Model Comparison
-
 [📊 View Model Comparison Results](results/model_comparison.csv)
+
+### Model Performance Results
+
+The following table presents the validation and test performance of the three evaluated machine learning models.
+
+| Model | Test Accuracy | Precision (Macro) | Recall (Macro) | F1-Score (Macro) | Detection Rate |
+|---|---:|---:|---:|---:|---:|
+| Random Forest | 74.15% | 76.13% | 47.28% | 47.29% | 58.37% |
+| **XGBoost** | **77.31%** | **77.95%** | **53.92%** | **55.62%** | **64.65%** |
+| SVM (Linear) | 71.49% | 61.99% | 50.50% | 49.35% | 60.54% |
+
+### Key Findings
+
+- XGBoost achieved the highest test accuracy of **77.31%**.
+- XGBoost achieved the highest macro F1-score of **55.62%**.
+- Random Forest recorded the lowest false positive rate of **2.64%**.
+- SVM recorded the lowest prediction latency of **3.52 ms per record**.
+
+**Best Overall Test Performance:** XGBoost, based on test accuracy and macro F1-score.
+
 
 
 ### Confusion Matrix
