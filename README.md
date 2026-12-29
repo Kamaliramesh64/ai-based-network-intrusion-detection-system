@@ -108,9 +108,8 @@ The system evaluates model performance using classification metrics and visualiz
 
 ### Model Comparison
 
-<div align="center">
-<img src="results/model_comparison.csv" width="85%" alt="Model comparison results">
-</div>
+[📊 View Model Comparison Results](results/model_comparison.csv)
+
 
 ### Confusion Matrix
 
